@@ -52571,5 +52571,178 @@
         "base_reward": 0
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "total_delegation_hp": 16971.181,
+    "total_curation_hive": 2.467201,
+    "distributable_hive": 2.343841,
+    "delegators": [
+      {
+        "name": "vinzie1",
+        "hp": 3509.632,
+        "base_reward": 0.484705
+      },
+      {
+        "name": "vvodjiu",
+        "hp": 2534.007,
+        "base_reward": 0.349964
+      },
+      {
+        "name": "gretelarmfeg",
+        "hp": 1501.551,
+        "base_reward": 0.207375
+      },
+      {
+        "name": "lj1728",
+        "hp": 1202.682,
+        "base_reward": 0.166099
+      },
+      {
+        "name": "katiekate86",
+        "hp": 1114.36,
+        "base_reward": 0.153901
+      },
+      {
+        "name": "suteru",
+        "hp": 1071.42,
+        "base_reward": 0.147971
+      },
+      {
+        "name": "diosarich",
+        "hp": 1018.849,
+        "base_reward": 0.14071
+      },
+      {
+        "name": "lolitaanana001",
+        "hp": 1012.648,
+        "base_reward": 0.139854
+      },
+      {
+        "name": "dreamrona",
+        "hp": 1006.834,
+        "base_reward": 0.139051
+      },
+      {
+        "name": "blueoctopus",
+        "hp": 508.735,
+        "base_reward": 0.07026
+      },
+      {
+        "name": "mayt",
+        "hp": 506.788,
+        "base_reward": 0.069991
+      },
+      {
+        "name": "jeanieviv84",
+        "hp": 415.923,
+        "base_reward": 0.057442
+      },
+      {
+        "name": "nesbi94",
+        "hp": 201.544,
+        "base_reward": 0.027835
+      },
+      {
+        "name": "rabino7515",
+        "hp": 200.405,
+        "base_reward": 0.027677
+      },
+      {
+        "name": "hopefulsoul",
+        "hp": 197.314,
+        "base_reward": 0.02725
+      },
+      {
+        "name": "ronimarie82",
+        "hp": 155.586,
+        "base_reward": 0.021488
+      },
+      {
+        "name": "krissymayol",
+        "hp": 104.113,
+        "base_reward": 0.014379
+      },
+      {
+        "name": "wanderelle",
+        "hp": 104.046,
+        "base_reward": 0.01437
+      },
+      {
+        "name": "izyllah-aeon",
+        "hp": 96.148,
+        "base_reward": 0.013279
+      },
+      {
+        "name": "rizz26",
+        "hp": 82.953,
+        "base_reward": 0.011456
+      },
+      {
+        "name": "jovan1978",
+        "hp": 53.168,
+        "base_reward": 0.007343
+      },
+      {
+        "name": "saijan19",
+        "hp": 52.023,
+        "base_reward": 0.007185
+      },
+      {
+        "name": "celestyne15",
+        "hp": 51.68,
+        "base_reward": 0.007137
+      },
+      {
+        "name": "heymariel",
+        "hp": 51.645,
+        "base_reward": 0.007133
+      },
+      {
+        "name": "arriane001",
+        "hp": 50.903,
+        "base_reward": 0.00703
+      },
+      {
+        "name": "desyah07",
+        "hp": 41.676,
+        "base_reward": 0.005756
+      },
+      {
+        "name": "daileen23",
+        "hp": 34.388,
+        "base_reward": 0.004749
+      },
+      {
+        "name": "gracefulwrites",
+        "hp": 31.257,
+        "base_reward": 0.004317
+      },
+      {
+        "name": "sammify",
+        "hp": 18.549,
+        "base_reward": 0.002562
+      },
+      {
+        "name": "joanna112890",
+        "hp": 15.361,
+        "base_reward": 0.002122
+      },
+      {
+        "name": "yhanyx87",
+        "hp": 14.57,
+        "base_reward": 0.002012
+      },
+      {
+        "name": "honeyjean24",
+        "hp": 10.425,
+        "base_reward": 0.00144
+      },
+      {
+        "name": "segundolhou29",
+        "hp": 0,
+        "base_reward": 0
+      }
+    ]
   }
 ]
